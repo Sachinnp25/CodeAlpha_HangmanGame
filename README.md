@@ -53,4 +53,4 @@ A simple command-line Hangman game developed in Python as part of the CodeAlpha 
 
 **Program:** CodeAlpha Python Programming Internship  
 **Task:** Task 1 – Hangman Game  
-**Intern:** Sachin Pal
+**Intern:** Sachin
